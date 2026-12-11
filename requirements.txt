@@ -1,0 +1,28 @@
+# Core data science
+pandas
+numpy
+scikit-learn==1.7.2   # pinned: models/churn_model.joblib was saved with this version
+joblib
+
+# Visualization (EDA notebooks)
+matplotlib
+seaborn
+plotly
+
+# Interactive dashboard (notebooks/04_dashboard)
+dash
+requests
+
+# Prediction API (api.py)
+fastapi
+uvicorn
+pydantic
+
+# Streamlit app (streamlit_app/)
+streamlit
+
+# PostgreSQL connection (notebooks/02_eda/db_and_eda.ipynb)
+psycopg2-binary
+
+# Running the notebooks
+jupyter
