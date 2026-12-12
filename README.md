@@ -47,6 +47,7 @@ The repository contains modeling notebooks and a training script covering these 
 - K-Nearest Neighbors (KNN)
 - Decision Tree
 - Support Vector Machine (SVM)
+- Random Forest
 
 Additional notebooks also experiment with Random Forest.
 
